@@ -1,0 +1,31 @@
+# Testing with Leakdown Tester
+We will first talk about the easiest way to test with LDT as a command-line tool. Open up a terminal and let's get started.
+
+Things vary a bit based on OS, however the general steps for running tests can be followed below:
+
+1. **Open Terminal:** Fire up your command line or terminal.
+
+2. **Navigate to Project Folder:** Use the `cd` command to navigate to the folder containing LDT:
+   
+   ```bash
+   cd /path/to/Leakdown-Tester
+   ```
+
+3. **Activate your virtual environment:**
+   - On macOS and Linux:
+     ```bash
+     source 'virtual env name'/bin/activate
+     ```
+
+   - On Windows:
+     ```bash
+     'virtual env name'\Scripts\activate
+     ```
+
+4. **Run LDT:** With the virtual environment activated, run LDT.py:
+   
+   ```bash
+   python3 LDT.py 'arguments go here'
+   ```
+Add whatever arguments you need to run the test desired, and you're set!
+Have fun, and go break stuff!
