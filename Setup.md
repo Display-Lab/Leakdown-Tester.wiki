@@ -49,7 +49,7 @@ To work with Leakdown Tester (and PFP) you'll need to clone the GitHub repositor
      git clone https://github.com/Display-Lab/Leakdown-Tester.git
      ```
 
-## Windows:
+## Windows
 
 1. **Open Git Bash**
    - If you haven't already, [install Git for Windows](https://git-scm.com/download/win) on your machine.
