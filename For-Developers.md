@@ -22,17 +22,15 @@ VSCode is operated and maintained by Microsoft, and includes user telemetry shar
 
 ## Setting Up VSCode/VSCodium (VSC)
 
-1. **Download VSC**
-[Download VSCode here](https://code.visualstudio.com/Download)
-[Download VSCodium here](https://vscodium.com/#install)
+### Download VSC
+Download [VSCode here](https://code.visualstudio.com/Download)    or    [VSCodium here](https://vscodium.com/#install)
 - Note: package managers can also download VSCodium easily for Linux, Mac, and Windows users - try it out if you want!
+- Once the installer is downloaded, run the installer executable.
 
-Once the installer is downloaded, run the installer executable.
-
-2. **Launch VSC**
+### Launch VSC
 Open up the newly downloaded VSC software on your machine
 
-3. **Install Extensions**
+### Install Extensions
 One of the best features of VSCode/VSCodium is its ultra-rich extension ecosystem. To make your experience even more streamlined while working with Leakdown Tester (LDT) and the Precision Feedback Pipeline (PFP), you can install some helpful extensions:
 
    - Open VSC.
@@ -42,24 +40,27 @@ One of the best features of VSCode/VSCodium is its ultra-rich extension ecosyste
      - *(Optional)* Python Docstring Generator (Nils Werner): Automatically generates docstrings for your Python functions and classes.
      - GitControl: Lets you use source control integrated with GitHub
 
-4. **Setup Integrated Terminal**
+### Setup Integrated Terminal
 As mentioned earlier, VSCode/VSCodium has an integrated terminal that will be very useful for running your Python scripts and managing the testing process.
 
    - In VSCode/VSCodium, go to the View menu (top bar!)l.
    - Select "Integrated Terminal" to open the integrated terminal at the bottom of the window.
 
-5. **Opening Your Project Folder**: Now you need to open the folder containing your Leakdown Tester project files:
+### Opening Your Project Folder
+Now you need to open the folder containing your Leakdown Tester project files:
 
    - Click on "File" in the top menu.
    - Select "Open Folder" and navigate to the directory where your Leakdown Tester project files are located.
    - Click "Open" to open the folder in VSCode/VSCodium.
 
-6. **Running Python Scripts**: With your project folder open and the integrated terminal ready, you can start running your Python scripts:
+### Running Python Scripts
+With your project folder open and the integrated terminal ready, you can start running your Python scripts:
 
    - In the integrated terminal, navigate to the location of your Python script using the `cd` command.
    - Run your Python script using the `python script_name.py` command.
 
-7. **Saving and Closing**: Remember to save your work frequently. To close VSCode/VSCodium, simply click the "X" button in the top-right corner of the application window. Your terminals will also save, which allows you to skip half the battle of setting up your workflow every time you sit down to test!
+### Saving and Closing
+Remember to save your work frequently. To close VSCode/VSCodium, simply click the "X" button in the top-right or top-left corner of the application window. Your terminals will also save, which allows you to skip half the battle of setting up your workflow every time you sit down to test!
 
 Congratulations! You're now ready to test!
 
