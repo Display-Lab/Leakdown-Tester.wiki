@@ -4,7 +4,7 @@ If you are having issues or want to learn how to set LDT up to run successful te
 # Installing Python
 First, to do any work with the code, we need to install python locally. 
 
-If you are a Linux user, you already have python installed, however it may be a different version than the V 3.10 native to the PFP software - LDT works in Python 3.12, but if you also want to run a local PFP instance you may want to think about setting up Python V 3.10. So far, the pipeline is working in 3.12, so it may not be all that important. 
+If you are a Linux user, you already have python installed, however it may be a different version than the V 3.10 native to the PFP software - LDT works in Python 3.11, but if you also want to run a local PFP instance you may want to think about setting up Python V 3.10. So far, the pipeline is working in 3.11, so it may not be all that important. 
 
 If you do want to run the pipeline locally, and in the native version, use a tool like [pyenv](https://github.com/pyenv/pyenv) to manage multiple python versions. Moving on.
 
