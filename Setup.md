@@ -135,10 +135,7 @@ If you recieve a similar message, LDT and the LDTvenv are working properly. Your
    ```
 
 
-
+# Troubleshooting and Next Steps
 For help, troubleshooting, or other questions, contact the development team.
 
-
-Otherwise, you now have the Leakdown Tester working on your machine! Go to the next wiki article to 
-
-[learn how to test an API with LDT](https://github.com/Display-Lab/Leakdown-Tester/wiki/Running-Leakdown-Tester)
+Otherwise, you now have the Leakdown Tester working on your machine! Go to the next wiki article to [learn how to test an API with LDT](https://github.com/Display-Lab/Leakdown-Tester/wiki/Running-Leakdown-Tester)
