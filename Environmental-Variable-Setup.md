@@ -6,7 +6,9 @@ Env Var declaration is OS dependent, and can be tricky, so detailed instructions
 ```shell
 set VARNAME="content"
 ```
-- With admin priviledges, you can set a **persistant** env var:
+<br>
+### Persistent settings
+- With admin privileges, you can set a **persistent** env var:
 ```shell
 setx VARNAME "content"
 ```
@@ -22,7 +24,8 @@ Mac users, you can do pretty much the same thing by a different method:
 ```bash
 export VARNAME=content
 ```
-There is a way to make it persist, though it requires changing the config of your shell, which should be somwhere like `/bin/bash`, etc. 
+### Persistent settings
+Making the env var persist within a MacOS environment requires some slight changes to the config of your shell, which should be somewhere like `/bin/bash`.
 Use:
 ```bash
 echo $SHELL
