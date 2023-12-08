@@ -13,7 +13,7 @@ Things vary a bit based on OS, however the general steps for running tests can b
 
 3. **Activate your virtual environment:**
    - On macOS and Linux:
-     ```bash
+     ```zsh
      source 'virtual env name'/bin/activate
      ```
 
@@ -22,10 +22,11 @@ Things vary a bit based on OS, however the general steps for running tests can b
      'virtual env name'\Scripts\activate
      ```
 
-4. **Run LDT:** With the virtual environment activated, run LDT.py:
+4. **Run LDT:**  
+With the virtual environment activated, run LDT.py - below is an example command that will test all personas from the PFKB against the heroku hosted PFP API instance and generates a summary report of the test.
    
-   ```bash
-   python3 LDT.py 'arguments go here'
+   ```zsh
+   python3 LDT.py --target heroku --allPersonas --report
    ```
 Add whatever arguments you need to run the test desired, and you're set!
 Have fun, and go break stuff!
